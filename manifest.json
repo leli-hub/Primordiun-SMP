@@ -1,10 +1,10 @@
 {
-  "packVersion": "1.0",
+  "packVersion": "1.9.1",
   "minecraftVersion": "1.20.1",
   "forgeVersion": "47.4.28",
   "serverAddress": "elgae-sp1-m001.elgaehost.com.br:25795",
   "changelog": [
-    "Atualizacao Primordiun v1.0 (245 mods)"
+    "Atualizacao Primordiun v1.9.1 (245 mods)"
   ],
   "managedDirs": [
     "mods"
@@ -1223,10 +1223,10 @@
       "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/polymorph-forge-0.49.11.1.20.1.jar"
     },
     {
-      "path": "mods/primordiun-1.9-all.jar",
-      "sha256": "0c55245867c6abdee35ed066a756bb3846b8c00937504cdff96d785e11cc6560",
-      "size": 14915920,
-      "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/primordiun-1.9-all.jar"
+      "path": "mods/primordiun-1.9.1-all.jar",
+      "sha256": "6b9db37313c1f600afce03e77eb6baddce19a7944e41524c88aaec0bda558d66",
+      "size": 15159411,
+      "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/primordiun-1.9.1-all.jar"
     },
     {
       "path": "mods/raccompat-1.20.1-0.1.3.jar",
