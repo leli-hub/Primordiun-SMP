@@ -4,7 +4,7 @@
   "forgeVersion": "47.4.28",
   "serverAddress": "elgae-sp1-m001.elgaehost.com.br:25795",
   "changelog": [
-    "Atualizacao Primordiun v1.9.2 (245 mods)"
+    "Atualizacao Primordiun v1.9.2 (244 mods)"
   ],
   "managedDirs": [
     "mods"
@@ -471,12 +471,6 @@
       "sha256": "131e205ce3eed384d701b336d8a0d4a671108ed56b6eff6014f0e407db2997f0",
       "size": 74871657,
       "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/alexscaves-2.0.2.jar"
-    },
-    {
-      "path": "mods/alexsmobs-1.22.9.jar",
-      "sha256": "16bc5bcc19db9029c24f951346ec71098e6f5b0afef96e61894a2e9407aad37c",
-      "size": 26350793,
-      "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/alexsmobs-1.22.9.jar"
     },
     {
       "path": "mods/alltheleaks-1.1.4+1.20.1-forge.jar",
