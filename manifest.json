@@ -1217,10 +1217,10 @@
       "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/polymorph-forge-0.49.11.1.20.1.jar"
     },
     {
-      "path": "mods/primordiun-1.9.2-all.jar",
-      "sha256": "f6bffa005dd39dea4df1330184b87c43fc1d0180bd1eb5c3c656b2b20f1735c8",
-      "size": 15483995,
-      "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/primordiun-1.9.2-all.jar"
+      "path": "mods/primordiun-1.9.3.jar",
+      "sha256": "698e535a046d3bcee0b261d536dd2a101e52a758fef71d4e4f6c98069ba36e5b",
+      "size": 18591037,
+      "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/primordiun-1.9.3.jar"
     },
     {
       "path": "mods/raccompat-1.20.1-0.1.3.jar",
