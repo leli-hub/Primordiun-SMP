@@ -4,7 +4,7 @@
   "forgeVersion": "47.4.28",
   "serverAddress": "elgae-sp1-m001.elgaehost.com.br:25795",
   "changelog": [
-    "Atualizacao Primordiun v1.9.2 (244 mods)"
+    "Atualizacao Primordiun v1.9.2 (243 mods)"
   ],
   "managedDirs": [
     "mods"
@@ -969,12 +969,6 @@
       "sha256": "30ef5c374dd23e3a7e7472b41b7479e673ab27d89fd5269a6cc6f7aeb563836a",
       "size": 6892564,
       "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/jei-1.20.1-forge-15.74.0.229.jar"
-    },
-    {
-      "path": "mods/jei_plus_plus-1.0.8a-1.20.1.jar",
-      "sha256": "f4984cf41f95babd7869c9bff3f661bf1b7f775e2ebdfef07b83c0f9cee6deec",
-      "size": 389858,
-      "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/jei_plus_plus-1.0.8a-1.20.1.jar"
     },
     {
       "path": "mods/journeymap-forge-1.20.1-6.0.7.jar",
