@@ -4,7 +4,7 @@
   "forgeVersion": "47.4.28",
   "serverAddress": "elgae-sp1-m001.elgaehost.com.br:25795",
   "changelog": [
-    "Atualizacao Primordiun v1.9.2 (243 mods)"
+    "Atualizacao Primordiun v1.9.2 (242 mods)"
   ],
   "managedDirs": [
     "mods"
@@ -1163,12 +1163,6 @@
       "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/noisium-forge-2.3.0.mc1.20-1.20.1.jar"
     },
     {
-      "path": "mods/notenoughcrashes-4.4.9+1.20.1-forge.jar",
-      "sha256": "e944656f2671b87d52af9756c48bcfb5b90956bef1a40bf1b5fcae731a367518",
-      "size": 134885,
-      "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/notenoughcrashes-4.4.9.1.20.1-forge.jar"
-    },
-    {
       "path": "mods/ntgl-1.20.1-3.1.2.jar",
       "sha256": "5a4320d6271158a5a8fd7014208f451f2ac71af6c05634c5680eadb725ca6670",
       "size": 4016064,
@@ -1212,8 +1206,8 @@
     },
     {
       "path": "mods/primordiun-1.9.10.jar",
-      "sha256": "c8a15dd3d72fc6a175f9e57fa4125b81db286be144aa42ba532746feb1b0609b",
-      "size": 23743178,
+      "sha256": "c909981ac725eb98bed2d551e304746d3bb64b98566c531633e9037e95b9fdc0",
+      "size": 24135821,
       "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/primordiun-1.9.10.jar"
     },
     {
