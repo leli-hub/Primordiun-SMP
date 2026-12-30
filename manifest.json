@@ -4,7 +4,7 @@
   "forgeVersion": "47.4.28",
   "serverAddress": "primordium.minecrafthost.com.br:45030",
   "changelog": [
-    "Atualizacao Primordiun v1.9.27.1 (256 mods)"
+    "Atualizacao Primordiun v1.9.27.1 (257 mods)"
   ],
   "managedDirs": [
     "mods"
@@ -663,6 +663,12 @@
       "sha256": "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2",
       "size": 1181413,
       "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/cloth-config-11.1.136-forge.jar"
+    },
+    {
+      "path": "mods/cluttered-[Forge]-3.0.3-1.20.1.jar",
+      "sha256": "c910256a0b14a9dd0eb0395201730d12fdd5cb793b5bc3f3ecc58566485f26af",
+      "size": 5551679,
+      "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/cluttered-.Forge.-3.0.3-1.20.1.jar"
     },
     {
       "path": "mods/comicsbubbleschat-1.4.4-Demon-build.jar",
