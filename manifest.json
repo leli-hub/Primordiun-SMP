@@ -1,10 +1,10 @@
 {
-  "packVersion": "1.9.27",
+  "packVersion": "1.9.27.1",
   "minecraftVersion": "1.20.1",
   "forgeVersion": "47.4.28",
   "serverAddress": "primordium.minecrafthost.com.br:45030",
   "changelog": [
-    "Atualizacao Primordiun v1.9.27 (242 mods)"
+    "Atualizacao Primordiun v1.9.27.1 (256 mods)"
   ],
   "managedDirs": [
     "mods"
@@ -39,6 +39,12 @@
       "sha256": "330f482487ac3135557b6e898d7e1ae5330321e9cfd5ba63e13a16cf2e8d8b98",
       "size": 22381010,
       "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/BiomesOPlenty-forge-1.20.1-19.0.0.96.jar"
+    },
+    {
+      "path": "mods/Botania-1.20.1-457-FORGE.jar",
+      "sha256": "916e482ecbe46cbac3af12ae7db8a150283d18e0d0fc7a85de0a614242b66a67",
+      "size": 12227976,
+      "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/Botania-1.20.1-457-FORGE.jar"
     },
     {
       "path": "mods/BrewinAndChewin-1.20.1-3.2.1.jar",
@@ -119,6 +125,12 @@
       "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/CustomPlayerModels-1.20-0.6.27a.jar"
     },
     {
+      "path": "mods/CyclopsCore-1.20.1-1.22.5.jar",
+      "sha256": "9d2c1a8df02be2a4282bd64a39e58a788f3874d5098d53224620051694abe4b4",
+      "size": 924124,
+      "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/CyclopsCore-1.20.1-1.22.5.jar"
+    },
+    {
       "path": "mods/Data_Anchor-forge-1.20.1-1.0.0.21.jar",
       "sha256": "7e51728e10fe858a5d6020683a42a064c611f1c8684dc1e463a42f9fe8f691e3",
       "size": 117910,
@@ -153,6 +165,12 @@
       "sha256": "8924a015f28348c806e6680addc2d5a8bcaf8439dd51ce48ce3b2f2b0e522407",
       "size": 756864,
       "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/EpheroLib-1.20.1-FORGE-1.2.0.jar"
+    },
+    {
+      "path": "mods/EvilCraft-1.20.1-1.3.7.jar",
+      "sha256": "1ab6d8d94c396a765dd4ac44870ba6d448580b37899a62c1187046d79bd14cbd",
+      "size": 2774905,
+      "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/EvilCraft-1.20.1-1.3.7.jar"
     },
     {
       "path": "mods/ExtremeSoundMuffler-3.51-forge-1.20.1.jar",
@@ -195,6 +213,12 @@
       "sha256": "77ca8ac81474d6bf55d51e444eab7ea85a9f02ff8178cffb1666822c08d947de",
       "size": 311982,
       "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/IAS-Forge-1.20.1-9.0.4.jar"
+    },
+    {
+      "path": "mods/IBEEditor-1.20-2.2.8-forge.jar",
+      "sha256": "8bceaa2c6c263a6019fa0a45145c15a28056fd2466dcf27a9805f6233557f53c",
+      "size": 974923,
+      "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/IBEEditor-1.20-2.2.8-forge.jar"
     },
     {
       "path": "mods/IDA_v2.1.3-1.20.1.jar",
@@ -413,6 +437,12 @@
       "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/SimplyTooltips-forge-0.1.5-1.20.1.jar"
     },
     {
+      "path": "mods/SmartBrainLib-forge-1.20.1-1.15.jar",
+      "sha256": "665f65f77cc36379a9ae11c09db5d9efa1ad4f8d017edc8f65903ff27cacdb1d",
+      "size": 362338,
+      "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/SmartBrainLib-forge-1.20.1-1.15.jar"
+    },
+    {
       "path": "mods/TerraBlender-forge-1.20.1-3.0.1.10.jar",
       "sha256": "c109016f46ca9bdae69976bf080bbf2e8e5968cb66c0a78845f8ca6af5dbbeb1",
       "size": 107532,
@@ -495,6 +525,12 @@
       "sha256": "b9c5928893a20d3feb0b4393e2c23d756a16d9abee24d9c14c98e6096d53844d",
       "size": 8501298,
       "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/appliedenergistics2-forge-15.4.12.jar"
+    },
+    {
+      "path": "mods/aquamirae-forge-1.20.1-7.1.14.jar",
+      "sha256": "5439edc57af3075a1600effe0906ba322e89346077bcb80b761a4bff4cbff59b",
+      "size": 25920958,
+      "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/aquamirae-forge-1.20.1-7.1.14.jar"
     },
     {
       "path": "mods/architectury-9.2.14-forge.jar",
@@ -603,6 +639,12 @@
       "sha256": "1cfed5826ca81787618dde3d8e52fdf06068a76712d45327ec36046229f955e7",
       "size": 724902,
       "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/chat_heads-0.15.7-forge-1.20.jar"
+    },
+    {
+      "path": "mods/chemlib-1.20.1-2.0.19.jar",
+      "sha256": "57d2ffc00f4d7d7241abe0b6a48f3b9742d73046419625439a65f59d66137d36",
+      "size": 13611240,
+      "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/chemlib-1.20.1-2.0.19.jar"
     },
     {
       "path": "mods/chipped-forge-1.20.1-3.0.7.jar",
@@ -959,6 +1001,24 @@
       "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/ironfurnaces-1.20.1-4.1.8.jar"
     },
     {
+      "path": "mods/irons_lib-1.20.1-2.5.0.jar",
+      "sha256": "7b2e15ab14e7b17a45ed77600ff2cede5c132f00c1cddc1a46368f7b17043968",
+      "size": 1178616,
+      "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/irons_lib-1.20.1-2.5.0.jar"
+    },
+    {
+      "path": "mods/irons_restrictions-1.20.1-1.4.0.jar",
+      "sha256": "7187572861ab79e60037cdf0c5add37c6f76cf7b6de04098a43049d1f94a5d7d",
+      "size": 874344,
+      "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/irons_restrictions-1.20.1-1.4.0.jar"
+    },
+    {
+      "path": "mods/irons_spellbooks-1.20.1-3.16.5.jar",
+      "sha256": "8303c91e1c4f0844dd7c421fe558dc18c6ef26470c30d4c8692bd03f12c3371a",
+      "size": 15771537,
+      "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/irons_spellbooks-1.20.1-3.16.5.jar"
+    },
+    {
       "path": "mods/jeed-1.20-2.2.6.jar",
       "sha256": "a8612a231e8e8372ad1868460b157374f1f4a9e818cad44b722cd9c48c9fc537",
       "size": 173911,
@@ -1145,6 +1205,12 @@
       "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/modernfix-forge-5.27.91.mc1.20.1.jar"
     },
     {
+      "path": "mods/modonomicon-1.20.1-forge-1.79.3.jar",
+      "sha256": "6a95475102948bff7046b53bc3882ebfdfcf8f0d7a5d14fe612e63680cfe18a3",
+      "size": 2239688,
+      "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/modonomicon-1.20.1-forge-1.79.3.jar"
+    },
+    {
       "path": "mods/moonlight-1.20-2.16.37-forge.jar",
       "sha256": "0cf5a628fd2dcde4a87b9e596657684c409836414fc86cbe110f3858824dc971",
       "size": 1421904,
@@ -1173,6 +1239,18 @@
       "sha256": "ac8b26da3c4ec73988c0b83ac3e77ab9a116f3f88066b4d174dc6563ffd335bd",
       "size": 1138929,
       "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/obscure_tooltips-forge-1.20.1-3.10.1.jar"
+    },
+    {
+      "path": "mods/observable-4.4.2.jar",
+      "sha256": "009958985786081dad4007f8b4a5899b7aa82951b194d81ec48076d68950a4e8",
+      "size": 470536,
+      "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/observable-4.4.2.jar"
+    },
+    {
+      "path": "mods/occultism-1.20.1-1.158.0.jar",
+      "sha256": "21449cefa0a64ab6a8750cdbf1e0f90408366f6e90497cf4d0367c98b2159754",
+      "size": 3960907,
+      "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/occultism-1.20.1-1.158.0.jar"
     },
     {
       "path": "mods/oceanicrealms-1.0.7-last-laster-ver.jar",
@@ -1281,6 +1359,12 @@
       "sha256": "feda3e674f2db27da910344a7909bcdb88e0a7d3202a4d58426677e27a4e7f43",
       "size": 1404910,
       "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/simplehats-forge-1.20.1-0.4.0a.jar"
+    },
+    {
+      "path": "mods/simplymore-forge-neoforge-1.1.4+1.20.1.jar",
+      "sha256": "50a14bf8d1aad4a38843d5fa88db71a8a2aecf03c65a558bf4a56ce71a828e17",
+      "size": 1570113,
+      "url": "https://github.com/leli-hub/Primordiun-SMP/releases/download/modpack-files/simplymore-forge-neoforge-1.1.4.1.20.1.jar"
     },
     {
       "path": "mods/simplyswords-forge-neoforge-1.70.2-1.20.1.jar",
